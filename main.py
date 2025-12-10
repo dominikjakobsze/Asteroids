@@ -21,6 +21,7 @@ def main():
                 return
         log_state()
         screen.fill("black")
+        player.update(dt)
         player.draw(screen)
         pygame.display.flip()
 
